@@ -259,7 +259,7 @@ Style FvwmIdent WindowListSkip
 ###########
 Colorset 0  fg #ffffff, bg #003c3c, hi, sh, Plain, NoShape
 Colorset 1  fg grey50, bg grey75, hi, sh, Plain, NoShape
-Colorset 2  fg white, bg steelblue, hi, sh, Plain, NoShape
+Colorset 2  fg black, bg steelblue, hi, sh, Plain, NoShape
 Colorset 3  fg grey50, bg grey75, hi, sh, Plain, NoShape
 Colorset 4  fg gainsboro, bg steelblue, hi, sh #101010, Plain, NoShape
 Colorset 5  fg #000000, bg #dddddd, hi, sh, Plain, NoShape
