@@ -258,10 +258,10 @@ Style FvwmIdent WindowListSkip
 #      14 - FvwmIconMan Iconified Button
 ###########
 Colorset 0  fg #ffffff, bg #003c3c, hi, sh, Plain, NoShape
-Colorset 1  fg grey50, bg grey75, hi, sh, Plain, NoShape
-Colorset 2  fg black, bg steelblue, hi, sh, Plain, NoShape
-Colorset 3  fg grey50, bg grey75, hi, sh, Plain, NoShape
-Colorset 4  fg gainsboro, bg steelblue, hi, sh #101010, Plain, NoShape
+Colorset 1  fg, bg grey75, hi, sh, Plain, NoShape
+Colorset 2  fg, bg steelblue4, hi, sh, Plain, NoShape
+Colorset 3  fg, bg grey75, hi, sh, Plain, NoShape
+Colorset 4  fg, bg steelblue4, hi, sh, Plain, NoShape
 Colorset 5  fg #000000, bg #dddddd, hi, sh, Plain, NoShape
 Colorset 6  fg #dddddd, bg #2d2d2d, hi, sh, Plain, NoShape
 Colorset 7  fg grey30, bg #dddddd, hi, sh, Plain, NoShape
@@ -291,8 +291,6 @@ AddToMenu   MenuFvwmRoot "Fvwm" Title
 + "Nautilus" Exec exec nautilus
 + "Firefox" Exec exec firefox
 + "Dolphin" Exec exec dolphin
-+ "GVim" Exec exec gvim
-+ "KWrite" Exec exec kwrite
 + "Konsole" Exec exec konsole
 + "Code" Exec exec code
 + "&Programs%icons/programs.png%" Popup MenuPrograms
