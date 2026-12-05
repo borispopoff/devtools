@@ -6,10 +6,10 @@
 export PATH="/opt/homebrew/opt/texinfo/bin:$PATH"
 export PKG_CONFIG_PATH="/opt/homebrew/opt/libxml2/lib/pkgconfig:/opt/homebrew/lib/pkgconfig:$PKG_CONFIG_PATH"
 
-SDK_PATH=$(xcrun --sdk macosx26.0 --show-sdk-path)
+SDK_PATH=$(xcrun --sdk macosx26.5 --show-sdk-path)
 BREW_PREFIX=$(brew --prefix)
 
-git clone git://git.savannah.gnu.org/git/emacs.git
+git clone git://git.savannah.gnu.org/emacs.git
 
 cd emacs
 ./autogen.sh
