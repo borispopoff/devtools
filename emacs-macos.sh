@@ -9,7 +9,8 @@ export PKG_CONFIG_PATH="/opt/homebrew/opt/libxml2/lib/pkgconfig:/opt/homebrew/li
 SDK_PATH=$(xcrun --sdk macosx26.5 --show-sdk-path)
 BREW_PREFIX=$(brew --prefix)
 
-git clone git://git.savannah.gnu.org/emacs.git
+## git clone git://git.savannah.gnu.org/emacs.git
+git clone https://github.com/borispopoff/emacs.git
 
 cd emacs
 ./autogen.sh
